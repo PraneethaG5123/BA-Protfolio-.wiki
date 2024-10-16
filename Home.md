@@ -1,1 +1,1 @@
-Welcome to the BA-Protfolio- wiki!
+This repository contains a collection of projects that demonstrate my capabilities as a Business Analyst. 
